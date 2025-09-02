@@ -1,0 +1,22 @@
+# Requests assíncrono
+aiohttp==3.9.5
+
+# HTML parsing
+beautifulsoup4==4.12.2
+lxml==4.9.3
+
+# OpenAI (para integração futura com validação multimodal)
+openai== 1.102.0
+
+# YOLOv8 (Ultralytics) - se você for validar imagens
+ultralytics==8.0.185
+
+# AWS S3 (boto3) - se você subir os dados no S3
+boto3==1.28.53
+
+# Extras
+tqdm==4.66.1          # barras de progresso
+python-dotenv==1.0.0  # carregar variáveis de ambiente (ex: chaves AWS / OpenAI)
+
+
+playwright==1.55.0
